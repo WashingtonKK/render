@@ -1,0 +1,11 @@
+{
+  "name": "render-minimal-app",
+  "version": "1.0.0",
+  "description": "Minimal app for Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
+
